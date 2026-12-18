@@ -5,28 +5,67 @@
 <meta name="description" content="Domus Kenvevañ : une cohabitation intergénérationnelle gagnant-gagnant autour de Rennes, pour valoriser une chambre disponible et accéder à un logement abordable en préservant son indépendance.">
 <link rel="stylesheet" href="css/styles.min.css"><link rel="stylesheet" href="css/kenvevan.css"><link rel="icon" href="assets/logo-kenvevan-maison.webp"><link rel="canonical" href="https://www.domuskenvevan.fr/"><meta name="theme-color" content="#0e2a47">
 <style>
-/* Mise en forme rédactionnelle, dans la palette et les composants existants. */
-.kenvevan .hero-intro{max-width:760px;margin:24px auto 0;text-align:center;color:var(--navy)}
-.kenvevan .hero-intro p{margin:0 0 12px;line-height:1.6}
-.kenvevan .hero-intro .hero-hook{font-size:clamp(1.15rem,2vw,1.45rem);font-weight:750}
-.kenvevan .hero-registration{text-align:center;margin:26px auto 0;color:var(--navy);font-weight:700}
-.kenvevan .hero-registration a{color:inherit;text-decoration:underline;text-underline-offset:3px}
-.kenvevan .profile-panel p{flex:0 0 auto;margin:0 0 14px}
+/* Harmonisation typographique de la page, palette et identité Domus conservées. */
+body.kenvevan{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:1rem;line-height:1.6;color:var(--ink)}
+.kenvevan main h2,.kenvevan main h3{font-family:inherit;font-weight:600;line-height:1.3;letter-spacing:-.012em}
+.kenvevan main h2{font-size:clamp(1.38rem,2.1vw,1.8rem)}
+.kenvevan main h3{font-size:clamp(1.08rem,1.5vw,1.25rem)}
+.kenvevan main p,.kenvevan main li{line-height:1.65}
+.kenvevan main strong,.kenvevan #pour-qui .card strong{font-weight:600}
+.kenvevan main p>strong:only-child{font-weight:550}
+.kenvevan main summary{font-weight:600}
+.kenvevan main .btn{font-weight:600;max-width:100%;white-space:normal;text-align:center;line-height:1.35}
+.kenvevan .section{padding:48px 0}
+.kenvevan .hero{padding:40px 0 34px}
+.kenvevan .hero-copy > .eyebrow{font-size:.77rem;letter-spacing:1.2px;font-weight:500;line-height:1.4;margin:0 auto 13px;max-width:600px}
+.kenvevan .hero-copy > h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(2rem,4vw,3.55rem);font-weight:700;line-height:1.12;margin:0 0 15px}
+.kenvevan .hero-copy > .tagline{font-size:clamp(1.1rem,1.7vw,1.45rem);font-weight:600;line-height:1.4;margin:0 auto;max-width:760px;text-wrap:balance}
+.kenvevan .hero-intro{max-width:740px;margin:17px auto 0;text-align:center;color:var(--navy)}
+.kenvevan .hero-intro p{font-size:1rem;margin:0 0 8px;line-height:1.55;text-wrap:balance;font-weight:400}
+.kenvevan .hero-intro .hero-hook{font-size:clamp(1rem,1.3vw,1.15rem);font-weight:500}
+.kenvevan .hero-intro p>strong:only-child{font-weight:400}
+.kenvevan .hero-profiles{margin-top:24px;gap:40px}
+.kenvevan .hero-profiles .profile-dialogue{min-height:200px;margin-bottom:8px}
+.kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{font-family:inherit;font-size:clamp(1.2rem,1.8vw,1.45rem);font-weight:600;line-height:1.3;min-height:200px;height:200px;padding:31px 40px 66px}
+.kenvevan .profile-panel{padding-top:12px}
+.kenvevan .profile-panel p{flex:0 0 auto;margin:0 0 12px;font-size:1rem;line-height:1.65}
 .kenvevan .profile-panel .btn{margin-top:auto;max-width:100%;white-space:normal}
-.kenvevan #pour-qui .card strong{font-weight:700}
-.kenvevan #concept h3{margin:24px 0 10px;color:var(--navy)}
-.kenvevan #avantages .benefits-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.kenvevan .hero-registration{text-align:center;margin:20px auto 0;color:var(--navy);font-weight:500}
+.kenvevan .hero-registration a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.kenvevan #concept h3{margin:21px 0 9px;color:var(--navy)}
+.kenvevan #concept #concept-title{line-height:1.3}
+.kenvevan #pour-qui .card h3{font-weight:600}
+.kenvevan #avantages .benefits-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .kenvevan #avantages .card{min-width:0;background:var(--navy);color:#fff;border:1px solid rgba(231,199,119,.18)}
 .kenvevan #avantages .card h3{color:var(--gold-2);margin-top:0}
 .kenvevan #avantages .card li{color:#fff;margin-bottom:8px}
 .kenvevan #avantages .card li::marker{color:var(--gold-2)}
 @media(max-width:900px){.kenvevan #avantages .benefits-grid{grid-template-columns:1fr}}
-@media(max-width:480px){.kenvevan .hero-intro{margin-top:18px}.kenvevan #avantages .card{padding:22px}}
+@media(max-width:720px){
+  body.kenvevan{margin:0;font-size:1rem;line-height:1.6}
+  .kenvevan .hero{padding:26px 0 28px}
+  .kenvevan .hero-copy > .eyebrow{font-size:.73rem;letter-spacing:.8px;max-width:290px;margin-bottom:10px}
+  .kenvevan .hero-copy > h1{font-size:clamp(1.78rem,6.6vw,2.35rem);margin-bottom:12px;line-height:1.16}
+  .kenvevan .hero-copy > .tagline{font-size:1.08rem;line-height:1.42;font-weight:600;max-width:350px}
+  .kenvevan .hero-intro{margin-top:13px;max-width:340px}
+  .kenvevan .hero-intro p,.kenvevan .hero-intro .hero-hook{font-size:1rem;line-height:1.5;margin-bottom:6px}
+  .kenvevan .hero-profiles{margin-top:18px;gap:30px}
+  .kenvevan .hero-profiles .profile-dialogue{min-height:176px;margin-bottom:4px}
+  .kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{max-width:300px;min-height:176px;height:176px;font-size:1.13rem;line-height:1.3;padding:25px 35px 59px}
+  .kenvevan .profile-panel{padding:8px 0}
+  .kenvevan .profile-panel p{margin-bottom:12px;font-size:1rem;line-height:1.6}
+  .kenvevan .hero-registration{margin-top:17px}
+  .kenvevan .section{padding:32px 0}
+  .kenvevan #avantages .card{padding:22px}
+  .kenvevan .kenvevan-fab{right:10px;bottom:calc(10px + env(safe-area-inset-bottom))}
+  .kenvevan .kenvevan-fab .fab-whatsapp{width:48px;height:48px}
+}
 </style>
 </head><body class="kenvevan">
 <header class="site-header"><div class="container nav"><a class="brand" href="#top"><img class="kenvevan-brand-logo" src="assets/logo-kenvevan-complet.webp" alt="Domus Kenvevañ : une maison et deux générations" width="80" height="80"><span>Domus Kenvevañ</span></a><button class="nav-toggle" aria-label="Ouvrir le menu" aria-controls="primary-nav" aria-expanded="false"><span></span><span></span><span></span></button><nav class="nav-links" id="primary-nav"><a href="#concept">Le concept</a><a href="#pour-qui">Pour qui ?</a><a href="#accompagnement">Accompagnement</a><a href="#a-propos">À propos</a><a href="#faq">Questions</a><a href="#partenaires">Devenir partenaire</a><a class="btn btn-gold" href="#contact">Contact</a></nav></div></header>
-<main id="top"><section class="hero"><div class="gold-wave" aria-hidden="true"></div><div class="container kenvevan-hero-content"><div class="hero-copy"><p class="eyebrow">Cohabitation intergénérationnelle solidaire</p><h1>DOMUS KENVEVAÑ</h1><p class="tagline">L’habitat solidaire : la solution à vos besoins !</p><div class="hero-intro"><p class="hero-hook">Deux générations, des besoins différents, une solution gagnant-gagnant.</p><p>Et si un espace disponible devenait une opportunité pour deux personnes ?</p><p>La cohabitation intergénérationnelle solidaire permet de concilier <strong>logement accessible, avantages économiques, indépendance et relations humaines.</strong></p><p><strong>Partagez un toit tout en conservant votre mode de vie.</strong></p></div><div class="hero-profiles"><article class="hero-profile"><div class="profile-dialogue"><h2 class="speech-bubble"><span>Je recherche<br>un logement</span></h2></div><div class="profile-panel"><p>Vous avez <strong>entre 18 et 29 ans inclus</strong> et recherchez un logement tout en maîtrisant votre budget ?</p><p>Découvrez une alternative économique et solidaire : partagez le logement d’un senior pour une contrepartie financière accessible, tout en conservant votre <strong>autonomie, votre intimité et votre rythme de vie.</strong></p><p>Que vous soyez étudiant, apprenti, jeune actif ou en transition professionnelle, cette solution peut vous permettre de consacrer davantage de moyens à vos projets.</p><p>DOMUS KENVEVAÑ vous accompagne dans la recherche d’un hôte dont les attentes et le mode de vie sont compatibles avec les vôtres.</p><p><strong>Un logement accessible, votre indépendance préservée et une expérience humaine enrichissante.</strong></p><a class="btn btn-gold" href="mailto:contact@domuskenvevan.fr?subject=Je%20recherche%20un%20logement" aria-label="Je recherche un logement — contacter Domus Kenvevañ">Je recherche un logement</a></div></article><article class="hero-profile"><div class="profile-dialogue"><h2 class="speech-bubble"><span>Je souhaite accueillir<br>un jeune</span></h2></div><div class="profile-panel"><p>Vous avez <strong>60 ans ou plus</strong>, êtes propriétaire ou locataire de votre maison ou de votre appartement, <strong>y compris en logement social</strong>, et disposez d’une chambre libre ?</p><p>Transformez cet espace disponible en une opportunité : bénéficiez d’un <strong>complément de revenus</strong>, allégez vos dépenses de logement ou profitez d’une présence conviviale, tout en conservant votre indépendance.</p><p>DOMUS KENVEVAÑ vous accompagne dans la recherche d’un jeune compatible avec vos attentes, vos habitudes et votre mode de vie.</p><p>Vous restez <strong>libre de choisir</strong> la personne que vous souhaitez accueillir, dans un cadre défini ensemble.</p><p><strong>Valorisez votre logement, préservez votre liberté et donnez du sens à votre espace disponible.</strong></p><a class="btn btn-gold" href="mailto:contact@domuskenvevan.fr?subject=Je%20souhaite%20accueillir%20un%20jeune" aria-label="Je souhaite accueillir un jeune — contacter Domus Kenvevañ">Je souhaite accueillir un jeune</a></div></article></div><p class="hero-registration"><a href="#contact">Inscription gratuite – Parlons ensemble de votre projet.</a></p></div></div></section>
+<main id="top"><section class="hero"><div class="gold-wave" aria-hidden="true"></div><div class="container kenvevan-hero-content"><div class="hero-copy"><p class="eyebrow">Cohabitation intergénérationnelle solidaire</p><h1>DOMUS KENVEVAÑ</h1><p class="tagline">L’habitat solidaire : la solution à vos besoins !</p><div class="hero-intro"><p class="hero-hook">Deux générations, des besoins différents, une solution gagnant-gagnant.</p><p><strong>Partagez un toit tout en conservant votre mode de vie.</strong></p></div><div class="hero-profiles"><article class="hero-profile"><div class="profile-dialogue"><h2 class="speech-bubble"><span>Je recherche<br>un logement</span></h2></div><div class="profile-panel"><p>Vous avez <strong>entre 18 et 29 ans inclus</strong> et recherchez un logement tout en maîtrisant votre budget ?</p><p>Découvrez une alternative économique et solidaire : partagez le logement d’un senior pour une contrepartie financière accessible, tout en conservant votre <strong>autonomie, votre intimité et votre rythme de vie.</strong></p><p>Que vous soyez étudiant, apprenti, jeune actif ou en transition professionnelle, cette solution peut vous permettre de consacrer davantage de moyens à vos projets.</p><p>DOMUS KENVEVAÑ vous accompagne dans la recherche d’un hôte dont les attentes et le mode de vie sont compatibles avec les vôtres.</p><p><strong>Un logement accessible, votre indépendance préservée et une expérience humaine enrichissante.</strong></p><a class="btn btn-gold" href="mailto:contact@domuskenvevan.fr?subject=Je%20recherche%20un%20logement" aria-label="Je recherche un logement — contacter Domus Kenvevañ">Je recherche un logement</a></div></article><article class="hero-profile"><div class="profile-dialogue"><h2 class="speech-bubble"><span>Je souhaite accueillir<br>un jeune</span></h2></div><div class="profile-panel"><p>Vous avez <strong>60 ans ou plus</strong>, êtes propriétaire ou locataire de votre maison ou de votre appartement, <strong>y compris en logement social</strong>, et disposez d’une chambre libre ?</p><p>Transformez cet espace disponible en une opportunité : bénéficiez d’un <strong>complément de revenus</strong>, allégez vos dépenses de logement ou profitez d’une présence conviviale, tout en conservant votre indépendance.</p><p>DOMUS KENVEVAÑ vous accompagne dans la recherche d’un jeune compatible avec vos attentes, vos habitudes et votre mode de vie.</p><p>Vous restez <strong>libre de choisir</strong> la personne que vous souhaitez accueillir, dans un cadre défini ensemble.</p><p><strong>Valorisez votre logement, préservez votre liberté et donnez du sens à votre espace disponible.</strong></p><a class="btn btn-gold" href="mailto:contact@domuskenvevan.fr?subject=Je%20souhaite%20accueillir%20un%20jeune" aria-label="Je souhaite accueillir un jeune — contacter Domus Kenvevañ">Je souhaite accueillir un jeune</a></div></article></div><p class="hero-registration"><a href="#contact">Inscription gratuite – Parlons ensemble de votre projet.</a></p></div></div></section>
 <section class="concept-block" id="concept" aria-labelledby="concept-title"><div class="section"><div class="container wide-copy"><h2 id="concept-title">Notre concept : une cohabitation gagnant-gagnant</h2>
+<p>Et si un espace disponible devenait une opportunité pour deux personnes ?</p><p>La cohabitation intergénérationnelle solidaire permet de concilier <strong>logement accessible, avantages économiques, indépendance et relations humaines.</strong></p>
 <p>Deux générations peuvent avoir des besoins différents et pourtant complémentaires.</p>
 <p>D’un côté, des personnes de 60 ans et plus disposent d’un espace inutilisé dans leur logement. De l’autre, des jeunes recherchent une solution de logement accessible pour poursuivre leurs études, travailler ou construire leurs projets.</p>
 <p>La cohabitation intergénérationnelle solidaire transforme ces besoins en une <strong>opportunité commune.</strong> Elle permet aux uns de valoriser leur espace disponible, de bénéficier d’un complément de revenus ou d’enrichir leur quotidien, et aux autres de maîtriser leur budget logement tout en préservant leur autonomie.</p>
