@@ -327,3 +327,10 @@ body.kenvevan,.kenvevan .hero{background:#fff}
 .kenvevan .legal-draft{padding:14px 18px;background:#f4f6f8;border-left:3px solid var(--gold)}
 .kenvevan .foot-links a{overflow-wrap:anywhere}
 @media(max-width:720px){.kenvevan #contact .contact-practical{grid-template-columns:1fr;gap:4px}.kenvevan.legal-page .nav{flex-wrap:wrap;gap:12px}}
+
+/* Contact flottant propre à Domus Kenvevañ */
+.kenvevan .kenvevan-fab .fab-whatsapp{color:#fff;background:#25d366;width:56px;height:56px;display:flex;align-items:center;justify-content:center;}
+.kenvevan .kenvevan-fab .fab-whatsapp:hover{background:#128c4a;}
+.kenvevan .phone-contact a{color:inherit;text-decoration:underline;}
+
+.kenvevan .kenvevan-fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:1000}.kenvevan .kenvevan-fab .fab-whatsapp{border-radius:50%;box-shadow:0 4px 16px #0004;text-decoration:none;}
