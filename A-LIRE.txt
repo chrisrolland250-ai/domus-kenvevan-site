@@ -1,1 +1,6 @@
-Version reconstruite depuis V61, pas depuis le dépôt actuel. Ne pas écraser Domus Premium. Prévisualisation : index.html. Avant publication : vérifier nom déclaré, JOAFE, adresse, directeur de publication, hébergeur, SIRET si attribué, prestataires RGPD, tarifs et conditions. Référencement bloqué volontairement jusqu’à validation (robots.txt et balises noindex). Vérifier le domaine personnalisé existant avant de remplacer CNAME.
+DOMUS KENVEVAÑ — mise à jour du 24/12/2026
+Version du site indépendant, issue de l’archive du dépôt fournie.
+Décompresser l’archive et copier le contenu (index.html, assets, css, js, etc.) à la racine du dépôt domus-kenvevan-site, sans toucher à Domus Premium. CNAME conservé : www.domuskenvevan.fr.
+Mobile : navigation tactile, marges de sécurité iOS, tableau des contributions adapté, icônes iOS/Android.
+Partage : Open Graph, aperçu JPEG, icônes et données structurées. Les applications et Google peuvent conserver l’ancien aperçu en cache. Tester après publication avec https://www.domuskenvevan.fr/.
+Le contenu, les tarifs et les mentions légales existants n’ont pas été modifiés.

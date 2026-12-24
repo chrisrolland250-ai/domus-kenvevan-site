@@ -1,0 +1,79 @@
+/* Compatibilité mobile et navigation tactile — DOMUS KENVEVAÑ.
+   Chargé en dernier pour conserver la présentation d’origine sur ordinateur. */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+.kenvevan img { max-width: 100%; }
+.kenvevan main, .kenvevan .container, .kenvevan .card,
+.kenvevan .hero-profile, .kenvevan .profile-panel { min-width: 0; }
+.kenvevan .site-header { padding-top: env(safe-area-inset-top, 0px); }
+.kenvevan .container { padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.kenvevan .nav-toggle { min-width: 44px; min-height: 44px; flex-shrink: 0; touch-action: manipulation; }
+.kenvevan .nav-toggle span { left: 9px; right: 9px; }
+.kenvevan .nav-toggle span:nth-child(1) { top: 14px; }
+.kenvevan .nav-toggle span:nth-child(2) { top: 21px; }
+.kenvevan .nav-toggle span:nth-child(3) { top: 28px; }
+.kenvevan .nav-links a, .kenvevan summary, .kenvevan .btn { touch-action: manipulation; }
+.kenvevan .nav .brand { min-width: 0; }
+.kenvevan .nav .brand span { white-space: normal; overflow-wrap: anywhere; }
+.kenvevan .site-footer a { overflow-wrap: anywhere; }
+.kenvevan .kenvevan-fab { right: calc(12px + env(safe-area-inset-right, 0px)); bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
+.kenvevan [id] { scroll-margin-top: calc(116px + env(safe-area-inset-top, 0px)); }
+.kenvevan .mobile-tariff-label { display: none; }
+@media (max-width: 1150px) {
+  .kenvevan .nav-toggle { display: block; }
+  .kenvevan .nav-links {
+    position: absolute; top: 100%; left: 0; right: 0;
+    display: grid; gap: 2px; padding: 8px 20px 14px;
+    padding-left: max(20px, env(safe-area-inset-left, 0px));
+    padding-right: max(20px, env(safe-area-inset-right, 0px));
+    background: var(--navy); opacity: 0; visibility: hidden; pointer-events: none;
+    max-height: calc(100vh - 112px);
+    max-height: calc(100dvh - 112px - env(safe-area-inset-top, 0px));
+    overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+  }
+  .kenvevan .nav-links.is-open { opacity: 1; visibility: visible; pointer-events: auto; transform: none; }
+  .kenvevan .nav-links a { display: flex; align-items: center; min-height: 44px; padding: 8px 12px; }
+  .kenvevan .nav-links .btn { justify-content: center; }
+}
+@media (max-width: 720px) {
+  .kenvevan .container { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .kenvevan .nav { min-height: 70px; padding-top: 8px; padding-bottom: 8px; gap: 10px; }
+  .kenvevan .nav .brand .kenvevan-brand-logo { width: 52px; height: 52px; }
+  .kenvevan .nav .brand span { font-size: clamp(.85rem, 3.8vw, 1.1rem); }
+  .kenvevan [id] { scroll-margin-top: calc(86px + env(safe-area-inset-top, 0px)); }
+  .kenvevan .hero-profiles, .kenvevan .two-cards, .kenvevan .steps,
+  .kenvevan .footer-grid, .kenvevan .contact-grid { grid-template-columns: minmax(0, 1fr); }
+  .kenvevan .hero-profile .speech-bubble, .kenvevan .hero-profile:nth-child(2) .speech-bubble { width: min(100%, 300px); max-width: 100%; }
+  .kenvevan .profile-panel { width: 100%; margin: 0; }
+  .kenvevan .btn { min-height: 44px; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+  .kenvevan .card, .kenvevan #avantages .card { padding: 20px; }
+  .kenvevan details { padding: 15px 16px; }
+  .kenvevan summary { min-height: 44px; padding: 9px 0; }
+  .kenvevan .site-footer { padding-bottom: calc(70px + env(safe-area-inset-bottom, 0px)); }
+  body.kenvevan { padding-bottom: 0; }
+  .kenvevan.legal-page .nav { flex-wrap: wrap; }
+  .kenvevan.legal-page .nav > .btn { width: auto; }
+}
+@media (max-width: 480px) {
+  .kenvevan #budget .solidarity-pricing { padding: 16px 12px; }
+  .kenvevan #budget .solidarity-table { display: block; font-size: .95rem; line-height: 1.5; }
+  .kenvevan #budget .solidarity-table caption { display: block; font-size: .95rem; }
+  .kenvevan #budget .solidarity-table thead {
+    position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden;
+    clip: rect(0,0,0,0); clip-path: inset(50%); white-space: nowrap;
+  }
+  .kenvevan #budget .solidarity-table tbody { display: block; }
+  .kenvevan #budget .solidarity-table tbody tr { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); margin-bottom: 10px; border-radius: 9px; overflow: hidden; }
+  .kenvevan #budget .solidarity-table tbody th { grid-column: 1/-1; background: var(--gold-2); color: var(--navy); font-weight: 600; }
+  .kenvevan #budget .solidarity-table tbody td { display: block; padding: 12px 6px; overflow-wrap: anywhere; }
+  .kenvevan #budget .mobile-tariff-label { display: block; margin-bottom: 4px; font-size: .85rem; font-weight: 400; }
+  .kenvevan #concept .wide-copy { width: calc(100% - 32px); padding: 20px 16px; }
+}
+@media (max-width: 350px) {
+  .kenvevan .hero-profile .speech-bubble, .kenvevan .hero-profile:nth-child(2) .speech-bubble { padding-left: 24px; padding-right: 24px; }
+  .kenvevan .hero-copy > h1 { font-size: 1.8rem; }
+  .kenvevan #pour-qui .social-housing, .kenvevan #partenaires .partners-card, .kenvevan #a-propos .about-card { padding: 20px 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  .kenvevan *, .kenvevan *::before, .kenvevan *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
